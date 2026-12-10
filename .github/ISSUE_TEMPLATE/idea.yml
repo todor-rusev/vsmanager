@@ -1,0 +1,20 @@
+name: Suggest an idea
+description: Something VS Manager could do, or do better.
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the idea. This page is public: leave out personal details and the contents of private conversations.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What you would like VS Manager to do.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would help
+      description: What you are trying to get done, and how you do it today.
