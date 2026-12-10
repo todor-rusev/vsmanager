@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Ideas and questions
+    url: https://github.com/todor-rusev/vsmanager/discussions
+    about: Suggest an idea or ask a question in Discussions, where others can join and vote.
   - name: Privacy questions
     url: https://vibestaffmanager.com/privacy/
     about: How VS Manager and its website treat your data.
